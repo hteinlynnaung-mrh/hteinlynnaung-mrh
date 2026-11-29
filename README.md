@@ -46,15 +46,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
-    <img alt="Software and Tools: HTML, CSS, Bootstrap, Tailwind CSS, React, Next.js, JavaScript, TypeScript, Python, Express.js, Java, Spring Boot, PHP, Laravel, React Native, Git, GitHub, MySQL, PostgreSQL, MongoDB, Docker, JLPT N2" src="./assets/skills-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hteinlynnaung-mrh/hteinlynnaung-mrh/main/assets/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hteinlynnaung-mrh/hteinlynnaung-mrh/main/assets/skills-light.svg">
+    <img alt="Software and Tools" src="https://raw.githubusercontent.com/hteinlynnaung-mrh/hteinlynnaung-mrh/main/assets/skills-dark.svg" width="100%">
   </picture>
 </p>
-
-<!--
-If the image doesn't show, use full raw URLs instead (replace "main" if your branch is named differently):
-https://raw.githubusercontent.com/hteinlynnaung-mrh/hteinlynnaung-mrh/main/assets/skills-dark.svg
-https://raw.githubusercontent.com/hteinlynnaung-mrh/hteinlynnaung-mrh/main/assets/skills-light.svg
--->
 
