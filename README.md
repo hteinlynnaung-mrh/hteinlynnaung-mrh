@@ -44,10 +44,17 @@
 
 ## 💻 Software and Tools
 
-<p align="left">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,js,ts,py,expressjs,java,spring,php,laravel&theme=dark&perline=7">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,js,ts,py,expressjs,java,spring,php,laravel&theme=light&perline=7">
-    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,js,ts,py,expressjs,java,spring,php,laravel&perline=7" alt="My Skills" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
+    <img alt="Software and Tools: HTML, CSS, Bootstrap, Tailwind CSS, React, Next.js, JavaScript, TypeScript, Python, Express.js, Java, Spring Boot, PHP, Laravel, React Native, Git, GitHub, MySQL, PostgreSQL, MongoDB, Docker, JLPT N2" src="./assets/skills-dark.svg" width="100%">
   </picture>
 </p>
+
+<!--
+If the image doesn't show, use full raw URLs instead (replace "main" if your branch is named differently):
+https://raw.githubusercontent.com/hteinlynnaung-mrh/hteinlynnaung-mrh/main/assets/skills-dark.svg
+https://raw.githubusercontent.com/hteinlynnaung-mrh/hteinlynnaung-mrh/main/assets/skills-light.svg
+-->
+
