@@ -44,10 +44,10 @@
 
 ## 💻 Software and Tools
 
-<p align="center">
-  <img
-    src="./assets/skills-grid.gif"
-    alt="Animated skills grid"
-    width="100%"
-  />
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,js,ts,py,expressjs,java,spring,php,laravel&theme=dark&perline=7">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,js,ts,py,expressjs,java,spring,php,laravel&theme=light&perline=7">
+    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,js,ts,py,expressjs,java,spring,php,laravel&perline=7" alt="My Skills" />
+  </picture>
 </p>
