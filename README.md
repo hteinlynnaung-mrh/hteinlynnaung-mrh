@@ -38,7 +38,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-## 🇯🇵 🇬🇧 Languages
+## 🇯🇵 Languages 🇬🇧
 
 ![JLPT N2](https://img.shields.io/badge/JLPT-N2-E60012?style=for-the-badge&logo=bookstack&logoColor=white)
 ![CEFR B2](https://img.shields.io/badge/CEFR-B2-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white)
