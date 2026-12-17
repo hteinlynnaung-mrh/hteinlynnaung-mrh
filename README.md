@@ -42,16 +42,6 @@
 
 ![JLPT N2](https://img.shields.io/badge/JLPT-N2-E60012?style=for-the-badge&logo=bookstack&logoColor=white)
 
-## 🌐 My Portfolio Website
-
-<div align="center">
-  <p><b>✨ Explore my projects, skills, and journey as a software engineering student ✨</b></p>
-
-  <a href="https://hteinlynnaung.vercel.app/">
-    <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" height="45">
-  </a>
-</div>
-
 ## 💻 Software and Tools
 
 <p align="center">
@@ -61,4 +51,25 @@
     <img alt="Software and Tools" src="https://raw.githubusercontent.com/hteinlynnaung-mrh/hteinlynnaung-mrh/main/assets/skills-dark.svg" width="100%">
   </picture>
 </p>
+
+## 🌐 My Portfolio Website
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <br>
+        <h3>Htein Lynn Aung</h3>
+        <p><b>Software Engineering Student&nbsp; • &nbsp;Aspiring Cloud & DevOps Engineer</b></p>
+        <p>
+          Discover my projects, technical skills, and learning journey.
+        </p>
+        <a href="https://hteinlynnaung.vercel.app/">
+          <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="View Portfolio" height="40">
+        </a>
+        <p><sub>hteinlynnaung.vercel.app</sub></p>
+      </td>
+    </tr>
+  </table>
+</div>
 
