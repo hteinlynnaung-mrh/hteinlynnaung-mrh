@@ -54,10 +54,19 @@
 </p>
 
 ## 🌐 My Portfolio Website
+
 <div align="center">
-  <p><b>✨ Explore my projects, skills, and journey as a software engineering student ✨</b></p>
-  <a href="https://hteinlynnaung.vercel.app/">
-    <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-000000?style=for-the-badge" alt="Visit My Portfolio" height="45">
+  <p>
+    <b>✨ Explore my projects, skills, and journey as a software engineering student ✨</b>
+  </p>
+
+  <a href="https://hteinlynnaung.vercel.app/"
+     target="_blank"
+     rel="noopener noreferrer">
+    <img
+      src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-000000?style=for-the-badge"
+      alt="Visit My Portfolio"
+      height="45">
   </a>
 </div>
 
