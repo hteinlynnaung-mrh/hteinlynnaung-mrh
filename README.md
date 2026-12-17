@@ -42,6 +42,18 @@
 
 ![JLPT N2](https://img.shields.io/badge/JLPT-N2-E60012?style=for-the-badge&logo=bookstack&logoColor=white)
 
+## 🌐 My Portfolio Website
+
+<div align="center">
+  <p><b>✨ Explore my projects, skills, and journey as a software engineering student ✨</b></p>
+
+  <a href="https://hteinlynnaung.vercel.app/">
+    <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" height="45">
+  </a>
+
+  <p><sub>🔗 <a href="https://hteinlynnaung.vercel.app/">hteinlynnaung.vercel.app</a></sub></p>
+</div>
+
 ## 💻 Software and Tools
 
 <p align="center">
