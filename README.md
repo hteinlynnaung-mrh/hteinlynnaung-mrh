@@ -50,8 +50,6 @@
   <a href="https://hteinlynnaung.vercel.app/">
     <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" height="45">
   </a>
-
-  <p><sub>🔗 <a href="https://hteinlynnaung.vercel.app/">hteinlynnaung.vercel.app</a></sub></p>
 </div>
 
 ## 💻 Software and Tools
