@@ -41,7 +41,7 @@
 ## 🇯🇵 Languages 🇬🇧
 
 ![JLPT N2](https://img.shields.io/badge/JLPT-N2-E60012?style=for-the-badge&logo=bookstack&logoColor=white)
-![CEFR B2](https://img.shields.io/badge/CEFR-B2-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white)
+![CEFR B1](https://img.shields.io/badge/CEFR-B1-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white)
 
 ## 💻 Software and Tools
 
