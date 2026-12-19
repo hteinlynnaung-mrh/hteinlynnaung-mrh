@@ -6,7 +6,11 @@ Beyond application development, I am actively building my knowledge of Computer 
 
 In the long term, I aspire to grow into a Software Architect or Technical Lead who can design robust systems, guide engineering teams, and contribute to the entire product development process. I am continuously learning, exploring new technologies, and building practical projects to strengthen my technical abilities and develop into a professional engineer capable of transforming ideas into complete, high-quality software products from concept to production.</h4>
 
-## <h4>こんにちは、ノースチェンマイ大学でソフトウェア工学を学んでいる ティン リン アウンです。現在は、コンピュータサイエンスの基礎とソフトウェア開発ライフサイクル（SDLC）に深く没頭しています。優れたソフトウェアの構築は、強力なアーキテクチャの基盤と開発プロセスの明確な理解から始まると信じています。私の旅は開発に留まりません。クラウドエンジニアリングやDevOpsへの専門知識の拡大に非常に意欲的です。コードとインフラストラクチャのギャップを埋め、スケーラブルで効率的、かつ自動化されたシステムを構築することに情熱を注いでいます。</h4>
+## <h4>こんにちは。ティン リン アウンです。ノースチェンマイ大学でソフトウェア工学を専攻し、ユーザーに実際に価値を届けるデジタルプロダクトの設計と開発に情熱を注いでいます。目標は、ユーザーのニーズの把握や直感的に使えるUI/UXの設計から、システム設計、ソフトウェアアーキテクチャの設計、開発、テスト、デプロイ、そして信頼性の高いWeb・モバイルアプリケーションの保守まで、ソフトウェア開発ライフサイクル（SDLC）全体に責任を持てるフルスタックソフトウェアエンジニアになることです。
+
+アプリケーション開発に加え、コンピュータサイエンスの基礎、システム設計、ソフトウェアアーキテクチャを積極的に学び、拡張性、セキュリティ、保守性を備えたシステムをどのように設計・構築するかについて理解を深めています。優れたソフトウェアエンジニアになるには、高いプログラミングスキルに加え、物事を批判的に考え、複雑な問題を解決し、的確な技術的判断を下す力が必要だと考えています。
+
+将来は、堅牢なシステムを設計し、エンジニアリングチームを導き、プロダクト開発の全工程に貢献できるソフトウェアアーキテクトやテクニカルリードを目指しています。アイデアの段階から本番運用まで、一貫して高品質なソフトウェアプロダクトを形にできるエンジニアになるために、学びを続け、新しい技術を探究し、実践的なプロジェクトを通して技術力を磨いています。</h4>
 
 ## 💻 Programming Languages
 
