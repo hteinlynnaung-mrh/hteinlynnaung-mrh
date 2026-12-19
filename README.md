@@ -72,9 +72,10 @@ In the long term, I aspire to grow into a Software Architect or Technical Lead w
      target="_blank"
      rel="noopener noreferrer">
     <img
-      src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-000000?style=for-the-badge"
+      src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-2ea44f?style=for-the-badge"
       alt="Visit My Portfolio"
       height="45">
   </a>
 </div>
+
 
