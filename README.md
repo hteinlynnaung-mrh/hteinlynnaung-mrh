@@ -1,7 +1,9 @@
 ## Hello! Welcome to my profile! 👋
 
 ## <h4>Hello, I'm Htein Lynn Aung, a Software Engineering student at North Chiang Mai University with a strong passion for designing and building meaningful digital products that deliver real value to users. My goal is to become a well-rounded Full-Stack Software Engineer who can take ownership of the entire Software Development Life Cycle (SDLC), from understanding user needs and designing intuitive UI/UX experiences to system design, software architecture, development, testing, deployment, and maintenance of reliable web and mobile applications.
+
 Beyond application development, I am actively building my knowledge of Computer Science fundamentals, system design, and software architecture to develop a deeper understanding of how scalable, secure, and maintainable systems are designed and engineered. I believe that becoming a great software engineer requires not only strong programming skills but also the ability to think critically, solve complex problems, and make sound technical decisions.
+
 In the long term, I aspire to grow into a Software Architect or Technical Lead who can design robust systems, guide engineering teams, and contribute to the entire product development process. I am continuously learning, exploring new technologies, and building practical projects to strengthen my technical abilities and develop into a professional engineer capable of transforming ideas into complete, high-quality software products from concept to production.</h4>
 
 ## <h4>こんにちは、ノースチェンマイ大学でソフトウェア工学を学んでいる ティン リン アウンです。現在は、コンピュータサイエンスの基礎とソフトウェア開発ライフサイクル（SDLC）に深く没頭しています。優れたソフトウェアの構築は、強力なアーキテクチャの基盤と開発プロセスの明確な理解から始まると信じています。私の旅は開発に留まりません。クラウドエンジニアリングやDevOpsへの専門知識の拡大に非常に意欲的です。コードとインフラストラクチャのギャップを埋め、スケーラブルで効率的、かつ自動化されたシステムを構築することに情熱を注いでいます。</h4>
